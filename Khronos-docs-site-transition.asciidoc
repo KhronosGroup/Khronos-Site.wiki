@@ -20,7 +20,7 @@ With multiple Khronos APIs adding Antora presentations soon (SPIR-V, OpenXR, Ope
 
 * Staging website - staging.khronos.org
 ** Used for testing, previews, PR deployment
-** Site is already running as staging-docs.vulkan.org but more generic staging.khronos.org matches publishing website structure (it is yet another virtual website on the same machine, like docs.vulkan.org and docs.khronos.org)
+** Site is already running as staging-docs.vulkan.org but more generic staging.khronos.org (or staging-docs.khronos.org if James prefers) matches publishing website structure (it is yet another virtual website on the same machine, like docs.vulkan.org and docs.khronos.org)
 ** Need to define internal structure, probably staging.khronos.org/<WG name>/{testing/*, deploy/PR-{github PR #}}
 ** Need access policies so spec editors and Khronos-Site PRs can deploy. Discuss with James - I have an admin login on docs.vulkan.org but we probably don't need that for most people
 
