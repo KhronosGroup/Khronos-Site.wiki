@@ -32,10 +32,10 @@ With multiple Khronos APIs adding Antora presentations soon (SPIR-V, OpenXR, Ope
 ** WGs will control content of their own sites and adding new components / repositories to them, with help where needed
 
 * Long-term
-** Currently we convert standalone.adoc files and/or single HTML-file asciidoctor builds to Antora structure dynamically
+** Currently we convert standalone .adoc files and/or single HTML-file asciidoctor builds to Antora structure dynamically
 ** Has very low impact on WG operations and retains existing publishing and ratification submission structure
 ** Eventually we may want to move to an Antora-centric workflow
-*** Need solutions for ratification submissions, and maybe for PDF generation, if we do this
+*** Need solutions for ratification submissions, and maybe for PDF generation, if we do this (likely using Antora Assembler)
 *** It would be disruptive, potentially very disruptive to workflows - not just the one-time refactoring which can cause conflicts with essentially every MR/PR in flight, but re-educating participants on the new tree setup and editing constraints
 
 
