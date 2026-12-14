@@ -4,11 +4,12 @@ With multiple Khronos APIs adding Antora presentations soon (SPIR-V, OpenXR, Ope
 ** Formal (low activity) TSG. No-IP zone.
 ** Marty continues to organize / set agenda
 ** Most activity will remain Vulkan-oriented
-** Charter includes maintaining a consistent UI structure / presentation / CSS (aside from API themes) across all Khronos Antora sites
+** Charter includes maintaining a consistent UI structure / presentation / CSS (aside from API themes) across all Khronos Antora sites. Now that we have met WCAG accessibility requirements, we should keep a close eye on UI / CSS changes going forward to prevent regressions.
 
 * Vulkan-Site repo to be renamed Khronos-Site
 ** Probably transition to main branch being common / shared resources, working branch per site to run the builds / deployment for that site
 ** All spec editors with Antora sites will need access, maybe admin access, to the repo
+** GH redirects old repo links so this should not be disruptive.
 
 * Publishing website - docs.khronos.org/<site name>
 ** docs.khronos.org/vulkan already shares content (not a redirect) with docs.vulkan.org, running on the same server - no other content, yet
