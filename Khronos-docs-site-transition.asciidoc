@@ -1,0 +1,41 @@
+With multiple Khronos APIs adding Antora presentations soon (SPIR-V, OpenXR, OpenCL), we should support use of Antora in a less Vulkan-centric fashion. Some points for discussion:
+
+* Docs call should be a space to consider needs of all WGs using Antora
+** Formal (low activity) TSG. No-IP zone.
+** Marty continues to organize / set agenda
+** Most activity will remain Vulkan-oriented
+** Charter includes maintaining a consistent UI structure / presentation / CSS (aside from API themes) across all Khronos Antora sites
+
+* Vulkan-Site repo to be renamed Khronos-Site
+** Probably transition to main branch being common / shared resources, working branch per site to run the builds / deployment for that site
+** All spec editors with Antora sites will need access, maybe admin access, to the repo
+
+* Publishing website - docs.khronos.org/<site name>
+** docs.khronos.org/vulkan already shares content (not a redirect) with docs.vulkan.org, running on the same server - no other content, yet
+** Deployment of a site update will be under spec editor's control
+** May have a way to deploy directly from CI (also see Staging website below), but spec editors are probably going to want to do manual review prior to switching
+** Should also have a way to back off to previous site version if a deployment disaster happens, that is less ad-hoc that what I currently do on Vulkan (login to the server, save the old site locally, then unpack the current zipfile)
+** If a WG really wants their own docs.<sitename>.org and Khronos owns that domain, they can have a setup like Vulkan currently has
+
+* Staging website - staging.khronos.org
+** Used for testing, previews, PR deployment
+** Site is already running as staging-docs.vulkan.org but more generic staging.khronos.org matches publishing website structure (it is yet another virtual website on the same machine, like docs.vulkan.org and docs.khronos.org)
+** Need to define internal structure, probably staging.khronos.org/<WG name>/{testing/*, deploy/PR-{github PR #}}
+** Need access policies so spec editors and Khronos-Site PRs can deploy. Discuss with James - I have an admin login on docs.vulkan.org but we probably don't need that for most people
+
+* Resources
+** Docs TSG sets policies in conjunction with affected WGs, maybe Randi / Emily
+** James will need to handle server-side implementation - access control, github secrets for access from PRs, retention policy for staging server
+** Jon will assist WGs wanting to deploy new sites if they wish
+** Steve has done a lot of CI and UI infrastructure in Vulkan-Site and hopefully can continue that
+** WGs will control content of their own sites and adding new components / repositories to them, with help where needed
+
+* Long-term
+** Currently we convert standalone.adoc files and/or single HTML-file asciidoctor builds to Antora structure dynamically
+** Has very low impact on WG operations and retains existing publishing and ratification submission structure
+** Eventually we may want to move to an Antora-centric workflow
+*** Need solutions for ratification submissions, and maybe for PDF generation, if we do this
+*** It would be disruptive, potentially very disruptive to workflows - not just the one-time refactoring which can cause conflicts with essentially every MR/PR in flight, but re-educating participants on the new tree setup and editing constraints
+
+
+ 
