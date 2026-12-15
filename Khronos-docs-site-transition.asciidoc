@@ -1,28 +1,29 @@
-With multiple Khronos APIs adding Antora presentations soon (SPIR-V, OpenXR, OpenCL), we should support use of Antora in a less Vulkan-centric fashion. Some points for discussion:
+With multiple Khronos WGs adding Antora presentations soon (SPIR-V, OpenXR, OpenCL), we will support use of Antora in a more API-neutral fashion. Some points for discussion:
 
 * Docs call should be a space to consider needs of all WGs using Antora
 ** Formal (low activity) TSG. No-IP zone.
+*** Marty will discuss on staff call 2026-12-18, may organize under WG Chairs. Would like a mailing list. Should invite at least spec editors / chairs of affected WGs.
 ** Marty continues to organize / set agenda
-** Most activity will remain Vulkan-oriented
+** Most activity will remain Vulkan-oriented at first
 ** Charter includes maintaining a consistent UI structure / presentation / CSS (aside from API themes) across all Khronos Antora sites. Now that we have met WCAG accessibility requirements, we should keep a close eye on UI / CSS changes going forward to prevent regressions.
 
-* Vulkan-Site repo to be renamed Khronos-Site
+* Vulkan-Site repo has been renamed Khronos-Site
 ** Probably transition to main branch being common / shared resources, working branch per site to run the builds / deployment for that site
 ** All spec editors with Antora sites will need access, maybe admin access, to the repo
-** GH redirects old repo links so this should not be disruptive.
+** GH redirects old repo links, so this should not be disruptive.
 
 * Publishing website - docs.khronos.org/<site name>
 ** docs.khronos.org/vulkan already shares content (not a redirect) with docs.vulkan.org, running on the same server - no other content, yet
 ** Deployment of a site update will be under spec editor's control
-** May have a way to deploy directly from CI (also see Staging website below), but spec editors are probably going to want to do manual review prior to switching
-** Should also have a way to back off to previous site version if a deployment disaster happens, that is less ad-hoc that what I currently do on Vulkan (login to the server, save the old site locally, then unpack the current zipfile)
-** If a WG really wants their own docs.<sitename>.org and Khronos owns that domain, they can have a setup like Vulkan currently has
+** May have a way to deploy directly from CI (also see Staging website below) via webhook or SSH, but spec editors are probably going to want to do manual review prior to switching. Vulkan-Tutorial has an example webhook.
+** Should also have a way to back off to previous site version if a deployment disaster happens, that is less ad-hoc that what we currently do on Vulkan (login to the server, save the old site locally, then unpack the current zipfile)
+** If a WG really wants their own docs.<sitename>.org and Khronos owns that domain, they can have a setup like Vulkan currently has with a separate virtual webserver configuration for the domain
 
-* Staging website - staging.khronos.org
+* Staging website - staging-docs.khronos.org
 ** Used for testing, previews, PR deployment
-** Site is already running as staging-docs.vulkan.org but more generic staging.khronos.org (or staging-docs.khronos.org if James prefers) matches publishing website structure (it is yet another virtual website on the same machine, like docs.vulkan.org and docs.khronos.org)
+** Site is already running as staging-docs.vulkan.org, but will be re-homed. We don't need both hostnames, just staging-docs.khronos.org.
 ** Need to define internal structure, probably staging.khronos.org/<WG name>/{testing/*, deploy/PR-{github PR #}}
-** Need access policies so spec editors and Khronos-Site PRs can deploy. Discuss with James - I have an admin login on docs.vulkan.org but we probably don't need that for most people
+** Need access policies so spec editors and Khronos-Site PRs can deploy. Discuss with James - I have an admin login on docs.vulkan.org but we probably don't need that for most people.
 
 * Resources
 ** Docs TSG sets policies in conjunction with affected WGs, maybe Randi / Emily
