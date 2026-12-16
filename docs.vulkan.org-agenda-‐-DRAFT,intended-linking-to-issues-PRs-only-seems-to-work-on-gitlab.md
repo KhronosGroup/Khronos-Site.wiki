@@ -4,27 +4,6 @@ Some topics below - LMK if there are others to discuss. Thx,
 
 Marty
 
-**Join Zoom Meeting**  
-https://khronosgroup.zoom.us/my/khrdevrel  
-**Password: 134679** 
-**Meeting ID: 279 636 9096**  
-One tap mobile  
-+12532158782,,2796369096#,,#,134679# US  
-+13017158592,,2796369096#,,#,134679# US  
-
-Dial by your location  
-        +1 253 215 8782 US  
-        +1 301 715 8592 US  
-        +1 312 626 6799 US (Chicago)  
-        +1 346 248 7799 US (Houston)  
-        +1 669 900 6833 US (San Jose)1434  
-        +1 929 205 6099 US (New York)  
-        877 853 5247 US Toll-free  
-        888 788 0099 US Toll-free  
-Meeting ID: 279 636 9096  
-Password: 134679  
-Find your local number: https://khronosgroup.zoom.us/u/ackuLSad9a
-
 Agenda: docs.vulkan.org call - 24 August 2026 (09:00 - 10:00 PDT / 17:00 - 18:00 BST)
 
 * Next call?  US Holiday - cancel?
